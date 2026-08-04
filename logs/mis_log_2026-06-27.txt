@@ -1,0 +1,376 @@
+2026-06-27 10:22:45,991 | INFO | ============================================================
+2026-06-27 10:22:45,991 | INFO | RBI MIS Automation Started
+2026-06-27 10:22:45,992 | INFO | Report Date: 2026-06-27
+2026-06-27 10:22:45,992 | INFO | ============================================================
+2026-06-27 10:22:45,992 | INFO | Loading data from: c:\Users\KIIT\RBI_MIS_Automation\data\NPA_Clean.xlsx
+2026-06-27 10:22:46,172 | INFO | Raw data loaded: 1883 rows, 9 columns
+2026-06-27 10:22:46,185 | INFO | After removing subtotals: 1786 rows
+2026-06-27 10:22:46,198 | INFO | Data validation completed successfully
+2026-06-27 10:22:46,198 | INFO | Final dataset: 1786 banks across 21 years
+2026-06-27 10:22:46,198 | INFO | Calculating MIS metrics...
+2026-06-27 10:22:46,201 | ERROR | Pipeline failed: 'Gross_NPA_Writeoff'
+2026-06-27 10:23:31,227 | INFO | ============================================================
+2026-06-27 10:23:31,228 | INFO | RBI MIS Automation Started
+2026-06-27 10:23:31,228 | INFO | Report Date: 2026-06-27
+2026-06-27 10:23:31,228 | INFO | ============================================================
+2026-06-27 10:23:31,228 | INFO | Loading data from: C:\Users\KIIT\RBI_MIS_Automation\data\NPA_Clean.xlsx
+2026-06-27 10:23:31,377 | INFO | Raw data loaded: 1883 rows, 9 columns
+2026-06-27 10:23:31,381 | INFO | After removing subtotals: 1786 rows
+2026-06-27 10:23:31,384 | INFO | Data validation completed successfully
+2026-06-27 10:23:31,385 | INFO | Final dataset: 1786 banks across 21 years
+2026-06-27 10:23:31,385 | INFO | Calculating MIS metrics...
+2026-06-27 10:23:31,387 | ERROR | Pipeline failed: 'Gross_NPA_Writeoff'
+2026-06-27 10:27:19,440 | INFO | ============================================================
+2026-06-27 10:27:19,440 | INFO | RBI MIS Automation Started
+2026-06-27 10:27:19,440 | INFO | Report Date: 2026-06-27
+2026-06-27 10:27:19,441 | INFO | ============================================================
+2026-06-27 10:27:19,441 | INFO | Loading data from: C:\Users\KIIT\RBI_MIS_Automation\data\NPA_Clean.xlsx
+2026-06-27 10:27:19,607 | INFO | Raw data loaded: 1883 rows, 9 columns
+2026-06-27 10:27:19,612 | INFO | After removing subtotals: 1786 rows
+2026-06-27 10:27:19,617 | INFO | Data validation completed successfully
+2026-06-27 10:27:19,618 | INFO | Final dataset: 1786 banks across 21 years
+2026-06-27 10:27:19,618 | INFO | Calculating MIS metrics...
+2026-06-27 10:27:19,629 | INFO | MIS metrics calculated successfully
+2026-06-27 10:27:19,630 | INFO | High Risk banks: 0
+2026-06-27 10:27:19,631 | INFO | Medium Risk banks: 1
+2026-06-27 10:27:19,631 | INFO | Low Risk banks: 1785
+2026-06-27 10:27:19,631 | INFO | Running anomaly detection...
+2026-06-27 10:27:19,818 | INFO | Z-Score anomalies: 232
+2026-06-27 10:27:19,818 | INFO | Isolation Forest anomalies: 179
+2026-06-27 10:27:19,818 | INFO | Total combined anomalies: 289
+2026-06-27 10:27:19,819 | INFO | Running K-Means clustering...
+2026-06-27 10:27:23,273 | INFO | Clustering completed
+2026-06-27 10:27:23,274 | INFO | Low Risk Cluster: 3 banks
+2026-06-27 10:27:23,275 | INFO | Medium Risk Cluster: 960 banks
+2026-06-27 10:27:23,275 | INFO | High Risk Cluster: 823 banks
+2026-06-27 10:27:23,275 | INFO | Training ML prediction models...
+2026-06-27 10:27:23,460 | INFO | Random Forest Accuracy: 100.00%
+2026-06-27 10:27:23,534 | INFO | XGBoost Accuracy: 100.00%
+2026-06-27 10:27:23,535 | INFO | Best Model: Random Forest (100.00% accuracy)
+2026-06-27 10:27:23,537 | INFO | Top 3 Risk Drivers:
+2026-06-27 10:27:23,537 | INFO |   Gross_NPA_Opening_Balance: 0.000
+2026-06-27 10:27:23,538 | INFO |   Gross_NPA_Addition: 0.000
+2026-06-27 10:27:23,538 | INFO |   Gross_NPA_Reduction: 0.000
+2026-06-27 10:27:23,567 | ERROR | Pipeline failed: index 1 is out of bounds for axis 1 with size 1
+2026-06-27 11:58:04,163 | INFO | ============================================================
+2026-06-27 11:58:04,164 | INFO | RBI MIS Automation Started
+2026-06-27 11:58:04,164 | INFO | Report Date: 2026-06-27
+2026-06-27 11:58:04,164 | INFO | ============================================================
+2026-06-27 11:58:04,164 | INFO | Loading data from: c:\Users\KIIT\RBI_MIS_Automation\data\NPA_Clean.xlsx
+2026-06-27 11:58:04,313 | INFO | Raw data loaded: 1883 rows, 9 columns
+2026-06-27 11:58:04,316 | INFO | After removing subtotals: 1786 rows
+2026-06-27 11:58:04,319 | INFO | Data validation completed successfully
+2026-06-27 11:58:04,320 | INFO | Final dataset: 1786 banks across 21 years
+2026-06-27 11:58:04,320 | INFO | Calculating MIS metrics...
+2026-06-27 11:58:04,326 | INFO | MIS metrics calculated successfully
+2026-06-27 11:58:04,326 | INFO | High Risk banks: 39
+2026-06-27 11:58:04,327 | INFO | Medium Risk banks: 152
+2026-06-27 11:58:04,327 | INFO | Low Risk banks: 1595
+2026-06-27 11:58:04,327 | INFO | Running anomaly detection...
+2026-06-27 11:58:04,469 | INFO | Z-Score anomalies: 232
+2026-06-27 11:58:04,469 | INFO | Isolation Forest anomalies: 179
+2026-06-27 11:58:04,470 | INFO | Total combined anomalies: 289
+2026-06-27 11:58:04,470 | INFO | Running K-Means clustering...
+2026-06-27 11:58:06,829 | INFO | Clustering completed
+2026-06-27 11:58:06,830 | INFO | Low Risk Cluster: 3 banks
+2026-06-27 11:58:06,830 | INFO | Medium Risk Cluster: 960 banks
+2026-06-27 11:58:06,831 | INFO | High Risk Cluster: 823 banks
+2026-06-27 11:58:06,831 | INFO | Training ML prediction models...
+2026-06-27 11:58:07,001 | INFO | Random Forest Accuracy: 96.65%
+2026-06-27 11:58:07,037 | INFO | XGBoost Accuracy: 99.16%
+2026-06-27 11:58:07,037 | INFO | Best Model: XGBoost (99.16% accuracy)
+2026-06-27 11:58:07,039 | INFO | Top 3 Risk Drivers:
+2026-06-27 11:58:07,039 | INFO |   Gross_NPA_Opening_Balance: 0.516
+2026-06-27 11:58:07,040 | INFO |   Gross_NPA_Reduction: 0.298
+2026-06-27 11:58:07,040 | INFO |   Gross_NPA_Write0off: 0.069
+2026-06-27 11:58:07,046 | INFO | Running ARIMA forecasting...
+2026-06-27 11:58:07,082 | INFO | ARIMA forecast completed
+2026-06-27 11:58:07,124 | INFO | Generating charts...
+2026-06-27 11:58:08,215 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:58:08,216 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:58:08,217 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:58:08,505 | INFO | Chart 1 saved: npa_trend.png
+2026-06-27 11:58:08,824 | INFO | Chart 2 saved: top10_banks.png
+2026-06-27 11:58:08,965 | INFO | Chart 3 saved: risk_distribution.png
+2026-06-27 11:58:09,273 | INFO | Chart 4 saved: anomaly_detection.png
+2026-06-27 11:58:09,332 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:58:09,333 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:58:09,333 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:58:09,334 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:58:09,571 | INFO | Chart 5 saved: npa_forecast.png
+2026-06-27 11:58:09,829 | INFO | Chart 6 saved: feature_importance.png
+2026-06-27 11:58:09,829 | INFO | All charts generated successfully
+2026-06-27 11:58:09,829 | INFO | Generating Excel report...
+2026-06-27 11:58:10,998 | INFO | Excel report saved: c:\Users\KIIT\RBI_MIS_Automation\output\RBI_NPA_MIS_Report_2026-06-27.xlsx
+2026-06-27 11:58:10,999 | INFO | Generating PDF report...
+2026-06-27 11:58:11,000 | ERROR | Pipeline failed: Character "—" at index 22 in text is outside the range of characters supported by the font used: "helveticaB". Please consider using a Unicode font.
+2026-06-27 11:59:21,565 | INFO | ============================================================
+2026-06-27 11:59:21,565 | INFO | RBI MIS Automation Started
+2026-06-27 11:59:21,565 | INFO | Report Date: 2026-06-27
+2026-06-27 11:59:21,566 | INFO | ============================================================
+2026-06-27 11:59:21,566 | INFO | Loading data from: c:\Users\KIIT\RBI_MIS_Automation\data\NPA_Clean.xlsx
+2026-06-27 11:59:21,714 | INFO | Raw data loaded: 1883 rows, 9 columns
+2026-06-27 11:59:21,718 | INFO | After removing subtotals: 1786 rows
+2026-06-27 11:59:21,721 | INFO | Data validation completed successfully
+2026-06-27 11:59:21,721 | INFO | Final dataset: 1786 banks across 21 years
+2026-06-27 11:59:21,722 | INFO | Calculating MIS metrics...
+2026-06-27 11:59:21,730 | INFO | MIS metrics calculated successfully
+2026-06-27 11:59:21,731 | INFO | High Risk banks: 39
+2026-06-27 11:59:21,731 | INFO | Medium Risk banks: 152
+2026-06-27 11:59:21,732 | INFO | Low Risk banks: 1595
+2026-06-27 11:59:21,732 | INFO | Running anomaly detection...
+2026-06-27 11:59:21,876 | INFO | Z-Score anomalies: 232
+2026-06-27 11:59:21,876 | INFO | Isolation Forest anomalies: 179
+2026-06-27 11:59:21,877 | INFO | Total combined anomalies: 289
+2026-06-27 11:59:21,877 | INFO | Running K-Means clustering...
+2026-06-27 11:59:24,321 | INFO | Clustering completed
+2026-06-27 11:59:24,322 | INFO | Low Risk Cluster: 3 banks
+2026-06-27 11:59:24,322 | INFO | Medium Risk Cluster: 960 banks
+2026-06-27 11:59:24,323 | INFO | High Risk Cluster: 823 banks
+2026-06-27 11:59:24,323 | INFO | Training ML prediction models...
+2026-06-27 11:59:24,538 | INFO | Random Forest Accuracy: 96.65%
+2026-06-27 11:59:24,597 | INFO | XGBoost Accuracy: 99.16%
+2026-06-27 11:59:24,598 | INFO | Best Model: XGBoost (99.16% accuracy)
+2026-06-27 11:59:24,599 | INFO | Top 3 Risk Drivers:
+2026-06-27 11:59:24,600 | INFO |   Gross_NPA_Opening_Balance: 0.516
+2026-06-27 11:59:24,600 | INFO |   Gross_NPA_Reduction: 0.298
+2026-06-27 11:59:24,601 | INFO |   Gross_NPA_Write0off: 0.069
+2026-06-27 11:59:24,607 | INFO | Running ARIMA forecasting...
+2026-06-27 11:59:24,633 | INFO | ARIMA forecast completed
+2026-06-27 11:59:24,642 | INFO | Generating charts...
+2026-06-27 11:59:24,815 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:24,816 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:24,816 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:25,105 | INFO | Chart 1 saved: npa_trend.png
+2026-06-27 11:59:25,518 | INFO | Chart 2 saved: top10_banks.png
+2026-06-27 11:59:25,665 | INFO | Chart 3 saved: risk_distribution.png
+2026-06-27 11:59:26,001 | INFO | Chart 4 saved: anomaly_detection.png
+2026-06-27 11:59:26,067 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:26,068 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:26,068 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:26,069 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:26,338 | INFO | Chart 5 saved: npa_forecast.png
+2026-06-27 11:59:26,614 | INFO | Chart 6 saved: feature_importance.png
+2026-06-27 11:59:26,614 | INFO | All charts generated successfully
+2026-06-27 11:59:26,614 | INFO | Generating Excel report...
+2026-06-27 11:59:27,887 | INFO | Excel report saved: c:\Users\KIIT\RBI_MIS_Automation\output\RBI_NPA_MIS_Report_2026-06-27.xlsx
+2026-06-27 11:59:27,887 | INFO | Generating PDF report...
+2026-06-27 11:59:27,888 | ERROR | Pipeline failed: Character "—" at index 22 in text is outside the range of characters supported by the font used: "helveticaB". Please consider using a Unicode font.
+2026-06-27 11:59:33,838 | INFO | ============================================================
+2026-06-27 11:59:33,838 | INFO | RBI MIS Automation Started
+2026-06-27 11:59:33,839 | INFO | Report Date: 2026-06-27
+2026-06-27 11:59:33,839 | INFO | ============================================================
+2026-06-27 11:59:33,839 | INFO | Loading data from: c:\Users\KIIT\RBI_MIS_Automation\data\NPA_Clean.xlsx
+2026-06-27 11:59:34,007 | INFO | Raw data loaded: 1883 rows, 9 columns
+2026-06-27 11:59:34,011 | INFO | After removing subtotals: 1786 rows
+2026-06-27 11:59:34,014 | INFO | Data validation completed successfully
+2026-06-27 11:59:34,015 | INFO | Final dataset: 1786 banks across 21 years
+2026-06-27 11:59:34,015 | INFO | Calculating MIS metrics...
+2026-06-27 11:59:34,021 | INFO | MIS metrics calculated successfully
+2026-06-27 11:59:34,022 | INFO | High Risk banks: 39
+2026-06-27 11:59:34,022 | INFO | Medium Risk banks: 152
+2026-06-27 11:59:34,023 | INFO | Low Risk banks: 1595
+2026-06-27 11:59:34,023 | INFO | Running anomaly detection...
+2026-06-27 11:59:34,178 | INFO | Z-Score anomalies: 232
+2026-06-27 11:59:34,178 | INFO | Isolation Forest anomalies: 179
+2026-06-27 11:59:34,178 | INFO | Total combined anomalies: 289
+2026-06-27 11:59:34,179 | INFO | Running K-Means clustering...
+2026-06-27 11:59:36,647 | INFO | Clustering completed
+2026-06-27 11:59:36,648 | INFO | Low Risk Cluster: 3 banks
+2026-06-27 11:59:36,649 | INFO | Medium Risk Cluster: 960 banks
+2026-06-27 11:59:36,649 | INFO | High Risk Cluster: 823 banks
+2026-06-27 11:59:36,649 | INFO | Training ML prediction models...
+2026-06-27 11:59:36,876 | INFO | Random Forest Accuracy: 96.65%
+2026-06-27 11:59:36,919 | INFO | XGBoost Accuracy: 99.16%
+2026-06-27 11:59:36,919 | INFO | Best Model: XGBoost (99.16% accuracy)
+2026-06-27 11:59:36,921 | INFO | Top 3 Risk Drivers:
+2026-06-27 11:59:36,922 | INFO |   Gross_NPA_Opening_Balance: 0.516
+2026-06-27 11:59:36,922 | INFO |   Gross_NPA_Reduction: 0.298
+2026-06-27 11:59:36,922 | INFO |   Gross_NPA_Write0off: 0.069
+2026-06-27 11:59:36,928 | INFO | Running ARIMA forecasting...
+2026-06-27 11:59:36,950 | INFO | ARIMA forecast completed
+2026-06-27 11:59:36,958 | INFO | Generating charts...
+2026-06-27 11:59:37,159 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:37,161 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:37,162 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:37,666 | INFO | Chart 1 saved: npa_trend.png
+2026-06-27 11:59:38,161 | INFO | Chart 2 saved: top10_banks.png
+2026-06-27 11:59:38,387 | INFO | Chart 3 saved: risk_distribution.png
+2026-06-27 11:59:38,956 | INFO | Chart 4 saved: anomaly_detection.png
+2026-06-27 11:59:39,063 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:39,064 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:39,065 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:39,065 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 11:59:39,519 | INFO | Chart 5 saved: npa_forecast.png
+2026-06-27 11:59:40,110 | INFO | Chart 6 saved: feature_importance.png
+2026-06-27 11:59:40,110 | INFO | All charts generated successfully
+2026-06-27 11:59:40,110 | INFO | Generating Excel report...
+2026-06-27 11:59:42,625 | INFO | Excel report saved: c:\Users\KIIT\RBI_MIS_Automation\output\RBI_NPA_MIS_Report_2026-06-27.xlsx
+2026-06-27 11:59:42,626 | INFO | Generating PDF report...
+2026-06-27 11:59:42,626 | ERROR | Pipeline failed: Character "—" at index 22 in text is outside the range of characters supported by the font used: "helveticaB". Please consider using a Unicode font.
+2026-06-27 16:47:23,591 | INFO | ============================================================
+2026-06-27 16:47:23,591 | INFO | RBI MIS Automation Started
+2026-06-27 16:47:23,591 | INFO | Report Date: 2026-06-27
+2026-06-27 16:47:23,591 | INFO | ============================================================
+2026-06-27 16:47:23,591 | INFO | Loading data from: c:\Users\KIIT\RBI_MIS_Automation\data\NPA_Clean.xlsx
+2026-06-27 16:47:23,783 | INFO | Raw data loaded: 1883 rows, 9 columns
+2026-06-27 16:47:23,787 | INFO | After removing subtotals: 1786 rows
+2026-06-27 16:47:23,791 | INFO | Data validation completed successfully
+2026-06-27 16:47:23,792 | INFO | Final dataset: 1786 banks across 21 years
+2026-06-27 16:47:23,792 | INFO | Calculating MIS metrics...
+2026-06-27 16:47:23,801 | INFO | MIS metrics calculated successfully
+2026-06-27 16:47:23,801 | INFO | High Risk banks: 39
+2026-06-27 16:47:23,802 | INFO | Medium Risk banks: 152
+2026-06-27 16:47:23,802 | INFO | Low Risk banks: 1595
+2026-06-27 16:47:23,802 | INFO | Running anomaly detection...
+2026-06-27 16:47:23,960 | INFO | Z-Score anomalies: 232
+2026-06-27 16:47:23,960 | INFO | Isolation Forest anomalies: 179
+2026-06-27 16:47:23,960 | INFO | Total combined anomalies: 289
+2026-06-27 16:47:23,961 | INFO | Running K-Means clustering...
+2026-06-27 16:47:27,707 | INFO | Clustering completed
+2026-06-27 16:47:27,708 | INFO | Low Risk Cluster: 3 banks
+2026-06-27 16:47:27,708 | INFO | Medium Risk Cluster: 960 banks
+2026-06-27 16:47:27,709 | INFO | High Risk Cluster: 823 banks
+2026-06-27 16:47:27,709 | INFO | Training ML prediction models...
+2026-06-27 16:47:27,867 | INFO | Random Forest Accuracy: 96.65%
+2026-06-27 16:47:27,917 | INFO | XGBoost Accuracy: 99.16%
+2026-06-27 16:47:27,918 | INFO | Best Model: XGBoost (99.16% accuracy)
+2026-06-27 16:47:27,919 | INFO | Top 3 Risk Drivers:
+2026-06-27 16:47:27,920 | INFO |   Gross_NPA_Opening_Balance: 0.516
+2026-06-27 16:47:27,920 | INFO |   Gross_NPA_Reduction: 0.298
+2026-06-27 16:47:27,920 | INFO |   Gross_NPA_Write0off: 0.069
+2026-06-27 16:47:27,929 | INFO | Running ARIMA forecasting...
+2026-06-27 16:47:27,957 | INFO | ARIMA forecast completed
+2026-06-27 16:47:28,003 | INFO | Generating charts...
+2026-06-27 16:47:29,527 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:47:29,528 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:47:29,528 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:47:29,879 | INFO | Chart 1 saved: npa_trend.png
+2026-06-27 16:47:30,225 | INFO | Chart 2 saved: top10_banks.png
+2026-06-27 16:47:30,379 | INFO | Chart 3 saved: risk_distribution.png
+2026-06-27 16:47:30,713 | INFO | Chart 4 saved: anomaly_detection.png
+2026-06-27 16:47:30,790 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:47:30,790 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:47:30,791 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:47:30,792 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:47:31,065 | INFO | Chart 5 saved: npa_forecast.png
+2026-06-27 16:47:31,347 | INFO | Chart 6 saved: feature_importance.png
+2026-06-27 16:47:31,347 | INFO | All charts generated successfully
+2026-06-27 16:47:31,348 | INFO | Generating Excel report...
+2026-06-27 16:47:32,731 | INFO | Excel report saved: c:\Users\KIIT\RBI_MIS_Automation\output\RBI_NPA_MIS_Report_2026-06-27.xlsx
+2026-06-27 16:47:32,732 | INFO | Generating PDF report...
+2026-06-27 16:47:32,733 | ERROR | Pipeline failed: Character "—" at index 22 in text is outside the range of characters supported by the font used: "helveticaB". Please consider using a Unicode font.
+2026-06-27 16:50:22,868 | INFO | ============================================================
+2026-06-27 16:50:22,869 | INFO | RBI MIS Automation Started
+2026-06-27 16:50:22,870 | INFO | Report Date: 2026-06-27
+2026-06-27 16:50:22,870 | INFO | ============================================================
+2026-06-27 16:50:22,870 | INFO | Loading data from: c:\Users\KIIT\RBI_MIS_Automation\data\NPA_Clean.xlsx
+2026-06-27 16:50:23,038 | INFO | Raw data loaded: 1883 rows, 9 columns
+2026-06-27 16:50:23,042 | INFO | After removing subtotals: 1786 rows
+2026-06-27 16:50:23,045 | INFO | Data validation completed successfully
+2026-06-27 16:50:23,046 | INFO | Final dataset: 1786 banks across 21 years
+2026-06-27 16:50:23,046 | INFO | Calculating MIS metrics...
+2026-06-27 16:50:23,055 | INFO | MIS metrics calculated successfully
+2026-06-27 16:50:23,056 | INFO | High Risk banks: 39
+2026-06-27 16:50:23,056 | INFO | Medium Risk banks: 152
+2026-06-27 16:50:23,056 | INFO | Low Risk banks: 1595
+2026-06-27 16:50:23,057 | INFO | Running anomaly detection...
+2026-06-27 16:50:23,201 | INFO | Z-Score anomalies: 232
+2026-06-27 16:50:23,201 | INFO | Isolation Forest anomalies: 179
+2026-06-27 16:50:23,201 | INFO | Total combined anomalies: 289
+2026-06-27 16:50:23,202 | INFO | Running K-Means clustering...
+2026-06-27 16:50:26,008 | INFO | Clustering completed
+2026-06-27 16:50:26,010 | INFO | Low Risk Cluster: 3 banks
+2026-06-27 16:50:26,012 | INFO | Medium Risk Cluster: 960 banks
+2026-06-27 16:50:26,013 | INFO | High Risk Cluster: 823 banks
+2026-06-27 16:50:26,014 | INFO | Training ML prediction models...
+2026-06-27 16:50:26,539 | INFO | Random Forest Accuracy: 96.65%
+2026-06-27 16:50:26,650 | INFO | XGBoost Accuracy: 99.16%
+2026-06-27 16:50:26,651 | INFO | Best Model: XGBoost (99.16% accuracy)
+2026-06-27 16:50:26,654 | INFO | Top 3 Risk Drivers:
+2026-06-27 16:50:26,655 | INFO |   Gross_NPA_Opening_Balance: 0.516
+2026-06-27 16:50:26,656 | INFO |   Gross_NPA_Reduction: 0.298
+2026-06-27 16:50:26,657 | INFO |   Gross_NPA_Write0off: 0.069
+2026-06-27 16:50:26,678 | INFO | Running ARIMA forecasting...
+2026-06-27 16:50:26,739 | INFO | ARIMA forecast completed
+2026-06-27 16:50:26,761 | INFO | Generating charts...
+2026-06-27 16:50:27,125 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:50:27,128 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:50:27,130 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:50:27,975 | INFO | Chart 1 saved: npa_trend.png
+2026-06-27 16:50:29,111 | INFO | Chart 2 saved: top10_banks.png
+2026-06-27 16:50:29,519 | INFO | Chart 3 saved: risk_distribution.png
+2026-06-27 16:50:30,564 | INFO | Chart 4 saved: anomaly_detection.png
+2026-06-27 16:50:30,788 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:50:30,789 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:50:30,790 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:50:30,791 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:50:31,715 | INFO | Chart 5 saved: npa_forecast.png
+2026-06-27 16:50:32,715 | INFO | Chart 6 saved: feature_importance.png
+2026-06-27 16:50:32,716 | INFO | All charts generated successfully
+2026-06-27 16:50:32,717 | INFO | Generating Excel report...
+2026-06-27 16:50:36,535 | INFO | Excel report saved: c:\Users\KIIT\RBI_MIS_Automation\output\RBI_NPA_MIS_Report_2026-06-27.xlsx
+2026-06-27 16:50:36,536 | INFO | Generating PDF report...
+2026-06-27 16:50:36,537 | ERROR | Pipeline failed: Character "—" at index 22 in text is outside the range of characters supported by the font used: "helveticaB". Please consider using a Unicode font.
+2026-06-27 16:55:03,220 | INFO | ============================================================
+2026-06-27 16:55:03,220 | INFO | RBI MIS Automation Started
+2026-06-27 16:55:03,220 | INFO | Report Date: 2026-06-27
+2026-06-27 16:55:03,221 | INFO | ============================================================
+2026-06-27 16:55:03,221 | INFO | Loading data from: C:\Users\KIIT\RBI_MIS_Automation\data\NPA_Clean.xlsx
+2026-06-27 16:55:03,376 | INFO | Raw data loaded: 1883 rows, 9 columns
+2026-06-27 16:55:03,380 | INFO | After removing subtotals: 1786 rows
+2026-06-27 16:55:03,383 | INFO | Data validation completed successfully
+2026-06-27 16:55:03,384 | INFO | Final dataset: 1786 banks across 21 years
+2026-06-27 16:55:03,384 | INFO | Calculating MIS metrics...
+2026-06-27 16:55:03,393 | INFO | MIS metrics calculated successfully
+2026-06-27 16:55:03,393 | INFO | High Risk banks: 39
+2026-06-27 16:55:03,393 | INFO | Medium Risk banks: 152
+2026-06-27 16:55:03,394 | INFO | Low Risk banks: 1595
+2026-06-27 16:55:03,394 | INFO | Running anomaly detection...
+2026-06-27 16:55:03,532 | INFO | Z-Score anomalies: 232
+2026-06-27 16:55:03,534 | INFO | Isolation Forest anomalies: 179
+2026-06-27 16:55:03,534 | INFO | Total combined anomalies: 289
+2026-06-27 16:55:03,534 | INFO | Running K-Means clustering...
+2026-06-27 16:55:06,082 | INFO | Clustering completed
+2026-06-27 16:55:06,083 | INFO | Low Risk Cluster: 3 banks
+2026-06-27 16:55:06,083 | INFO | Medium Risk Cluster: 960 banks
+2026-06-27 16:55:06,084 | INFO | High Risk Cluster: 823 banks
+2026-06-27 16:55:06,084 | INFO | Training ML prediction models...
+2026-06-27 16:55:06,236 | INFO | Random Forest Accuracy: 96.65%
+2026-06-27 16:55:06,271 | INFO | XGBoost Accuracy: 99.16%
+2026-06-27 16:55:06,272 | INFO | Best Model: XGBoost (99.16% accuracy)
+2026-06-27 16:55:06,273 | INFO | Top 3 Risk Drivers:
+2026-06-27 16:55:06,274 | INFO |   Gross_NPA_Opening_Balance: 0.516
+2026-06-27 16:55:06,274 | INFO |   Gross_NPA_Reduction: 0.298
+2026-06-27 16:55:06,274 | INFO |   Gross_NPA_Write0off: 0.069
+2026-06-27 16:55:06,279 | INFO | Running ARIMA forecasting...
+2026-06-27 16:55:06,298 | INFO | ARIMA forecast completed
+2026-06-27 16:55:06,299 | INFO |   2026: Rs.383,663.75 Crores
+2026-06-27 16:55:06,299 | INFO |   2027: Rs.357,721.73 Crores
+2026-06-27 16:55:06,299 | INFO |   2028: Rs.340,003.00 Crores
+2026-06-27 16:55:06,300 | INFO | Generating charts...
+2026-06-27 16:55:06,461 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:55:06,462 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:55:06,463 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:55:06,731 | INFO | Chart 1 saved: npa_trend.png
+2026-06-27 16:55:07,098 | INFO | Chart 2 saved: top10_banks.png
+2026-06-27 16:55:07,238 | INFO | Chart 3 saved: risk_distribution.png
+2026-06-27 16:55:07,541 | INFO | Chart 4 saved: anomaly_detection.png
+2026-06-27 16:55:07,613 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:55:07,614 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:55:07,615 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:55:07,615 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-27 16:55:07,873 | INFO | Chart 5 saved: npa_forecast.png
+2026-06-27 16:55:08,158 | INFO | Chart 6 saved: feature_importance.png
+2026-06-27 16:55:08,158 | INFO | All charts generated successfully
+2026-06-27 16:55:08,158 | INFO | Generating Excel report...
+2026-06-27 16:55:09,392 | INFO | Excel report saved: C:\Users\KIIT\RBI_MIS_Automation\output\RBI_NPA_MIS_Report_2026-06-27.xlsx
+2026-06-27 16:55:09,392 | INFO | Generating PDF report...
+2026-06-27 16:55:09,691 | INFO | PDF report saved: C:\Users\KIIT\RBI_MIS_Automation\output\RBI_NPA_MIS_Report_2026-06-27.pdf
+2026-06-27 16:55:09,691 | INFO | ============================================================
+2026-06-27 16:55:09,692 | INFO | MIS AUTOMATION COMPLETED SUCCESSFULLY
+2026-06-27 16:55:09,692 | INFO | Excel Report: C:\Users\KIIT\RBI_MIS_Automation\output\RBI_NPA_MIS_Report_2026-06-27.xlsx
+2026-06-27 16:55:09,692 | INFO | PDF Report: C:\Users\KIIT\RBI_MIS_Automation\output\RBI_NPA_MIS_Report_2026-06-27.pdf
+2026-06-27 16:55:09,692 | INFO | Charts: C:\Users\KIIT\RBI_MIS_Automation\charts
+2026-06-27 16:55:09,692 | INFO | Logs: C:\Users\KIIT\RBI_MIS_Automation\logs\mis_log_2026-06-27.txt
+2026-06-27 16:55:09,693 | INFO | ============================================================
