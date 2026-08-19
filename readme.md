@@ -215,7 +215,7 @@ Source: Reserve Bank of India DBIE Portal
 ---
 
 ## Author
-[Your Name]
+PALLAVI RANI
 B.Tech Computer Science & IT
 Skills: Python, Power BI, SQL, Machine Learning,
 Data Analytics
